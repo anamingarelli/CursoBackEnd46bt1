@@ -45,14 +45,18 @@ Resultado Esperado: O texto é exibido literalmente no corpo da tabela como text
 Abra o diretório storage/framework/views no VS Code.
 Resultado Esperado: Arquivos .php com hashes criptográficos gerados pelo Blade contendo chamadas nativas de echo e($variavel).
 
+![alt text](image-6.png)
 
 #### Teste 7 — Teste do Comando de Limpeza de Cache:
 Execute no terminal: php artisan view:clear.
 Resultado Esperado: Mensagem "Compiled views cleared successfully". Ao recarregar a página no navegador, novos arquivos compilados são gerados instantaneamente.
 
+![alt text](image-7.png)
 
 #### Teste 8 — Injeção Dinâmica de Scripts com @push e @stack:
 Acesse a ficha técnica de uma O.S. cadastrada clicando em Ver Ficha em http://localhost:8000/ordens.
 Abra o DevTools (F12 ➔ Elements) e role até o final do <body>.
 Resultado Esperado: O bloco <script> do botão de impressão foi inserido exatamente na posição da diretiva @stack('scripts') do layout mestre.
+
+![alt text](image-8.png)
 
